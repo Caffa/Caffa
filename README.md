@@ -9,7 +9,7 @@ I build tools for my own workflows. I like Python, pretty visualizations, and "l
 
 I use Alfred, Keyboard Maestro, and Python to automate anything requiring multiple steps. If I can launch it with a keyword, I will. I love hacking solutions together to keep my setup fast and low-effort.
 
-- 🇸🇬 I'm currently living in my **Obsidian** vaults and exploring agentic coding in **OpenCode**.
+- 🇸🇬 I'm currently living in my **Obsidian** vaults and exploring agentic coding in **OpenCode** with **Kimaki**.
 
 ![alt text](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![alt text](https://img.shields.io/badge/Obsidian-%23483699.svg?style=for-the-badge&logo=obsidian&logoColor=white)
@@ -17,18 +17,17 @@ I use Alfred, Keyboard Maestro, and Python to automate anything requiring multip
 
 - 🔭 I'm currently reading: *Tiny Experiments* by Anne-Laure Le Cunff. *A System for Writing* by Bob Doto. *The Pathless Path* by Paul Miller.
 - 🌱 I'm currently learning: How to make AI agents easier to work with. (Openclaw is so hyped, and yet the ideas behind the agent harness are really interesting. Memory, search, preference saving and how to make your AI assistant smarter + less expensive to run)
-- 👯 I'm looking to collaborate on: [Blob Office (Opencode Plugin)](https://github.com/Caffa/Session-Character-Visualizer), feedback and pull-requests please.
+- 👯 I'm looking to collaborate on: my [Obsidian Plugins](https://github.com/Caffa/links-coloring), feedback and pull-requests please.
 - 💬 Talk to me about: Obsidian Zettelkasten systems, Roam book clubs (non-fiction) or Alfred workflows.
 
 
 You should look at my favourite projects:
-- A little obsidian plugin: [ Link Colorer](https://github.com/Caffa/links-coloring) does one simple thing, very well. It makes different links, different colours.
-- [Blob Office (Opencode Plugin)](https://github.com/Caffa/Session-Character-Visualizer): Making agentic coding visual and less overwhelming by turning every open session into blob characters wandering around.
+- A little obsidian plugin: [Link Colorer](https://github.com/Caffa/links-coloring) does one simple thing, very well. It makes different links, different colours.
 - My most loved youtube video: [How to make a Meta-Template Picker in Obsidian](https://www.youtube.com/watch?v=5zcdG6ZWja4)
 
 [![Tokscale Stats](https://tokscale.ai/api/embed/Caffa/svg)](https://tokscale.ai/u/Caffa)
 
-**Backstory**: In 2025, I completed my PhD in Multi-Agent Reinforcement Learning (MARL) with a focus on how multi-agent teams (of AI agents) can learn to collaborate.
+**Backstory**: In 2025, I completed my PhD in Multi-Agent Reinforcement Learning (MARL) with a focus on how multi-agent teams (of AI agents) can learn to collaborate. Now I am focused on Zettelkasten systems and agentic AI.
 
 [Substack](https://actionablenotes.substack.com) | [YouTube](https://twitter.com/MwahaCookie) | [Twitter](https://twitter.com/MwahaCookie)
 
